@@ -1,5 +1,7 @@
 # Markdown Collector - Website to Markdown
 
+> **No longer maintained.** I switched browsers and don't use this extension anymore. I don't plan any releases after 1.4.6, including security fixes. If you want to continue it, you can fork it under the GPL-3.0.
+
 A **Firefox extension** that helps you save web pages as Markdown and manage them efficiently. Perfect for sharing content with AI assistants like ChatGPT.
 
 ## Features
@@ -37,7 +39,7 @@ session-only storage. Changing modes moves the key and deletes the old copy.
 
 _For developers:_
 
-1. Clone: `git clone https://github.com/simonb97/markdown-collector.git`
+1. Clone: `git clone https://github.com/simon-ami/markdown-collector.git`
 2. Load in Firefox:
    - Go to `about:debugging#/runtime/this-firefox`
    - Click "Load Temporary Add-on"
@@ -99,12 +101,9 @@ _For developers:_
 
 _Shortcuts can be customized in Firefox Add-ons settings._
 
-## Roadmap
+## Changelog
 
-See [Roadmap.md](Roadmap.md).
-
-Changelog is at the end of [Roadmap.md](Roadmap.md).
-
+See the [version history on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/markdown-collector/versions/).
 
 ## Automated Firefox releases
 
@@ -135,25 +134,6 @@ To build locally without publishing: `bash zip.sh`. Output is
 API credentials never belong in the repository. Pull-request workflows do not
 receive them. The workflow submits for review; it cannot bypass Mozilla's
 approval process or guarantee immediate publication.
-
-## Contributing
-
-Contributions are welcome! Whether it's reporting bugs, suggesting features, or submitting pull requests, your help is appreciated.
-
-1. **Fork the Repository**
-2. **Create a New Branch:**
-   ```bash
-   git checkout -b feature/YourFeature
-   ```
-3. **Commit Your Changes:**
-   ```bash
-   git commit -m "Add some feature"
-   ```
-4. **Push to the Branch:**
-   ```bash
-   git push origin feature/YourFeature
-   ```
-5. **Open a Pull Request**
 
 ## License
 
