@@ -39,7 +39,7 @@ session-only storage. Changing modes moves the key and deletes the old copy.
 
 _For developers:_
 
-1. Clone: `git clone https://github.com/simon-ami/markdown-collector.git`
+1. Clone: `git clone https://github.com/simonbenedict/markdown-collector.git`
 2. Load in Firefox:
    - Go to `about:debugging#/runtime/this-firefox`
    - Click "Load Temporary Add-on"

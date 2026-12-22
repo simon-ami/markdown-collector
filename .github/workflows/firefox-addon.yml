@@ -70,7 +70,7 @@ jobs:
   publish:
     name: Submit to Mozilla Add-ons
     needs: build
-    if: needs.build.outputs.publish == 'true' && github.repository == 'simon-ami/markdown-collector' && github.ref == 'refs/heads/main'
+    if: needs.build.outputs.publish == 'true' && github.repository == 'simonbenedict/markdown-collector' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     concurrency:
       group: markdown-collector-amo-publish
